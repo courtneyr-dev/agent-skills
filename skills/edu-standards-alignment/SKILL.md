@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # Standards alignment and professional sources
 
-A mapping is only as strong as the source behind it. This skill keeps one registry of standards, qualification and policy sources (`references/standards-registry.json`, 23 records) and one of professional organizations (`references/organizations.json`, 12 records), each checked against its live page on 2026-11-25: 19 standards records and 10 organizations verified, NBEA, NBEA CBTR and PBEA unreachable, and the rest recorded as gaps or unverified. It checks every alignment against them.
+A mapping is only as strong as the source behind it. This skill keeps one registry of standards, qualification and policy sources (`references/standards-registry.json`, 23 records, 20 verified) and one of professional organizations (`references/organizations.json`, 23 records), each checked against its live page: standards on 2026-11-25 (19 verified) and, after a browser read on 2026-11-27, NBEA 2023 (verified: access, edition and license recorded) and 22 of 23 organizations. CSforALL stays unverified because its current site does not match its earlier description; nothing in the registry says an organization or credential is held. It checks every alignment against them.
 
 ## When to use and when not to
 

@@ -1,0 +1,7 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://susvalleypa.csteachers.org/
+Result: page loaded; page title: Home - CSTA Susquehanna Valley
+Facts below are in my own words; no page paragraph is copied.
+- Chapter for CS educators in Central Pennsylvania, begun in 2021 and mostly virtual, meeting on Zoom.
+- Home page announces a CSTA annual conference meet-up for Pennsylvania chapter leaders (a past event).

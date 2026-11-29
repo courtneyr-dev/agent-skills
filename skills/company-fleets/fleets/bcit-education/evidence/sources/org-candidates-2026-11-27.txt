@@ -1,0 +1,29 @@
+# Candidate organizations added as unverified, 2026-11-27
+
+Provenance: web search result summaries only. No page below was read. ACM's pages returned HTTP 403 to an automated fetch the same day (no user agent was spoofed), so ACM's affiliated organizations page was seen only through search.
+
+Searches (standard mode):
+- ACM Education Board Education Council computing curricula CS2023 about
+- CSforALL consortium computer science education community
+- Computing Research Association CRA-E education committee and IEEE Computer Society education computing curricula
+- Pennsylvania CSTA chapter computer science teachers Pennsylvania Department of Education computer science standards
+- Computing At School UK, Code.org, NCWIT, ABET CAC accreditation computer science education organizations
+- ACM affiliated educational organizations list CSTA NCWIT Code.org IEEE Computer Society CSAB
+- Computing At School BCS Academy of Computing computing teachers community England
+- ICER International Computing Education Research conference ACM SIGCSE ITiCSE about
+
+Per record, the URL that appeared in results:
+- acm-curricula: https://www.acm.org/education/curricula-recommendations
+- ieee-cs-curriculum-accreditation: https://www.computer.org/volunteering/boards-and-committees/professional-educational-activities/curriculum-accreditation-committee
+- abet-csab: https://www.abet.org/
+- csforall: https://csforall.org/about
+- code-org: https://code.org/
+- ncwit: https://ncwit.org/
+- acm-icer: https://icer2026.acm.org/
+- computing-at-school: https://www.computingatschool.org.uk/about-us
+- csta-pittsburgh: https://pittsburghpa.csteachers.org/page/about-us
+- csta-susquehanna-valley: https://susvalleypa.csteachers.org/
+
+ACM's affiliated organizations page, as search reported it, lists CSTA, SIGCSE, SIGITE, ACM-W, CRA, IFIP, NCWIT, ABET and CSAB accreditation, and ICCP certification. ACM Education Board reports for FY2018 to FY2021 also name Code.org, CSforALL, IEEE and Informatics4All as affiliated or external groups. Not added: a CRA education committee (no source found) and IFIP's education committee (unverified).
+
+Resume: a person opens each URL in a browser, then sets status to verified with verified_on and a real evidence file, and fills audience, resources, professional_learning and terms from the page.

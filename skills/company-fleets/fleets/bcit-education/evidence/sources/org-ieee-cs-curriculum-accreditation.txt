@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.computer.org/volunteering/boards-and-committees/professional-educational-activities/curriculum-accreditation-committee
+Result: page loaded; page title: Curriculum & Accreditation Committee
+Facts below are in my own words; no page paragraph is copied.
+- Advises the IEEE Computer Society on curricula and program accreditation, undergraduate through doctoral, and answers to the Professional & Educational Activities Board.
+- Lists IT2017, CSEC2017, CC2020 and CS2023 as recent curricular reports it collaborated on.
+- Names current work: disseminating CS2023, liaison with ACM Education Board, ABET, CSAB and CRA, and a student-preparedness project.

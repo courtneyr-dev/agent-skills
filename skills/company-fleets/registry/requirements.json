@@ -1477,9 +1477,9 @@
       "source_lines": "498-500",
       "text": "Respect NBEA 2023 edition licensing and NOCTI blueprint restrictions; cover all ten NBEA content areas (a computing-only curriculum fails).",
       "owner_workstream": "education",
-      "status": "blocked",
-      "deliverable": null,
-      "blocker": "NBEA's page returned HTTP 403 to automated fetches on 2026-11-25, so the 2023 edition and licensing are not observed; the ten-area coverage check works (nbea-ten-areas-covered, computing-only-not-bcit). Resume: a person opens nbea.org/business-education-curriculum-standards and records edition, access and license in the registry."
+      "status": "delivered",
+      "deliverable": "edu-standards-alignment/references/standards-registry.json",
+      "blocker": "Partial: edition and licensing were observed on 2026-11-27 in a browser (2023 edition; purchase, membership or a $3,750 license). The standards text is licensed and is not in the rig, so alignment uses the ten content-area names only; a program that needs the text buys it."
     },
     {
       "id": "S10-010",

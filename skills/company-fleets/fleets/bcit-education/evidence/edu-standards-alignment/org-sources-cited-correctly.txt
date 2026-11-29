@@ -1,5 +1,5 @@
 $ python3 fleets/bcit-education/evalrun.py expect --exit 0 --contains unverified-organization -- python3 ../edu-standards-alignment/scripts/standards_check.py org-refs fleets/bcit-education/fixtures/bcit-unit-store/org-refs-ok.json
-# run 2026-11-26 (cwd: company-fleets) case bcit-education.eval.org-sources-cited-correctly
+# run 2026-11-27 (cwd: company-fleets) case bcit-education.eval.org-sources-cited-correctly
 {
   "ok": true,
   "errors": 0,
@@ -23,14 +23,14 @@ $ python3 fleets/bcit-education/evalrun.py expect --exit 0 --contains unverified
       "findings": []
     },
     {
-      "name": "Pennsylvania Business Education Association",
-      "organization": "pbea",
+      "name": "CSforALL",
+      "organization": "csforall",
       "relation": "community",
       "findings": [
         {
           "severity": "note",
           "code": "unverified-organization",
-          "message": "Pennsylvania Business Education Association was unreachable on the live source"
+          "message": "CSforALL was unverified on the live source"
         }
       ]
     }
