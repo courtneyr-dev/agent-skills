@@ -133,11 +133,11 @@ class Gate(Sandbox):
 
 
 class RealRecord(unittest.TestCase):
-    def test_imp_001_waits_for_review_and_promotion(self):
+    def test_imp_001_is_reviewed_and_promoted(self):
         g = imp.gate("IMP-001", SKILLS)
-        self.assertEqual(g["stage"], "evaluated", g["reasons"])
-        self.assertFalse(g["promotable"])
-        self.assertTrue(any("no review" in r for r in g["reasons"]))
+        self.assertEqual(g["stage"], "promoted", g["reasons"])
+        self.assertTrue(g["installed_is_patched"])
+        self.assertEqual(g["reasons"], [])
 
 
 if __name__ == "__main__":
