@@ -1014,6 +1014,7 @@ company-fleets/scripts/fleetlib/untrusted.py
 company-fleets/scripts/fleetlib/workflow.py
 company-fleets/scripts/foundation-evidence.sh
 company-fleets/scripts/owner-fixtures.py
+company-fleets/scripts/tests/fixtures/untrusted-pre-IMP-001.py
 company-fleets/scripts/tests/support.py
 company-fleets/scripts/tests/test_acceptance.py
 company-fleets/scripts/tests/test_adversarial.py
