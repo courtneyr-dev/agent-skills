@@ -215,7 +215,7 @@ Added in 1.1.0: 37 gate skills, `company-fleets`, `factory-rig` and `factory-exe
   `company-fleets/fleets/`. All of them sit under `skills/` so the relative paths hold.
 - **Three editions are public-authored.** Their canonical copies hold run folders, owner ledgers,
   leases, review reports and machine paths. The editions keep what `validate --strict`, the tests
-  and the gates read, measured by tracing file opens, and leave the rest out: 1,032 company-fleets
+  and the gates read, measured by tracing file opens, and leave the rest out: 1,045 company-fleets
   files ship, each listed in `publish/public-authored.files`. Machine values are environment
   variables with defaults relative to the skill folder, documented in `config.example.env` and
   `config/frig.example.env`.
