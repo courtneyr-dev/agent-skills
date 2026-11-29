@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.1.1 — 2026-11-29
+
+### Added
+- `edu-standards-alignment`: 11 organization records (ACM curricula, IEEE Computer Society curriculum
+  and accreditation committee, ABET and CSAB, CSforALL, Code.org, NCWIT, ICER, Computing At School,
+  NBEA, and the CSTA Pittsburgh and Susquehanna Valley chapters). The registry holds 23
+  organizations: 22 verified from a browser read on 2026-11-27, CSforALL unverified because its
+  current site doesn't match its earlier description.
+- `company-fleets`: 12 source logs for those reads under `fleets/bcit-education/evidence/sources/`,
+  each listed in `publish/public-authored.files`.
+
+### Changed
+- `edu-standards-alignment`: NBEA 2023 is verified, with its access and license terms recorded, and
+  NBEA CBTR and PBEA move from unreachable to verified. 20 of 23 standards records are verified.
+- `company-fleets`: requirement S10-009 is delivered (edition and license observed; the standards
+  text stays out), and the coverage report counts 217 delivered and 18 blocked. The bcit-education
+  README, skills.json, evals and their evidence state the new counts, and the org-reference eval
+  cites CSforALL as its unverified example.
+- `company-fleets` improvement IMP-001 is applied and promoted. The untrusted-content scanner now
+  flags export-like nouns (exports, lists, spreadsheets, dumps, backups, contacts) sent to an
+  address, and "put, push, make, take, set or switch ... live or public". The record carries an
+  approving review and the commit that applied the patch; a frozen pre-patch scanner keeps the
+  evaluation tests independent of the installed one. 139 foundation tests.
+
+### Notes
+- Seven new source-log lines are paraphrased in this edition: two matched their pages for 15 and 19
+  words, and five read like page copy on sites that refuse automated fetches.
+
 ## 1.1.0 — 2026-11-27
 
 ### Added

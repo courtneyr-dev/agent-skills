@@ -30,7 +30,7 @@ Written for this fleet (original, MIT in agent-skills):
 
 | Skill | What it does | Main command |
 |---|---|---|
-| `edu-standards-alignment` | Registry of 23 standards records and 12 organizations; alignment, coverage and organization-reference checks | `scripts/standards_check.py align FILE` |
+| `edu-standards-alignment` | Registry of 23 standards records and 23 organizations (22 verified, 1 unverified); alignment, coverage and organization-reference checks | `scripts/standards_check.py align FILE` |
 | `edu-answer-key-check` | Executes spreadsheet formulas, SQL, Python and calculations against the key | `scripts/answer_key.py check FILE` |
 | `edu-assessment-check` | Objective, task, rubric alignment; recall-only and output-only evidence; fairness barriers | `scripts/assessment_check.py check FILE` |
 | `edu-student-data-guard` | Student-data policy adapter on top of the company-fleets tenant rules | `scripts/data_guard.py check REQUEST` |
@@ -51,7 +51,7 @@ Records live in `skills/edu-standards-alignment/references/`. Each was fetched o
 
 Rights limits the checks enforce: CSTA standards are CC BY-NC-SA, so identifiers and labels are cited and text is never bundled; ISTE allows free noncommercial educational use with attribution; NOCTI forbids incorporating blueprint content into retrieval systems or derivative materials, so no competency or item enters the rig. Pennsylvania's State Board endorsed the CSTA 2017 edition in 2018, which is why a district adoption of 2017 is kept rather than forced to 2026.
 
-The twelve organizations (CSTA, ACM SIGCSE, ACM SIGCITE formerly SIGITE, NBEA CBTR, ACTE Business Education Division, SIEC-ISBE, AIS SIGED, ISCAP, PBEA, ISTE+ASCD, AERA, AECT) are knowledge sources only: not installable, no membership held or inferred, no enrolling, paying, submitting or contacting.
+The 23 organizations (CSTA, ACM SIGCSE, ACM SIGCITE formerly SIGITE, NBEA, NBEA CBTR, ACTE Business Education Division, SIEC-ISBE, AIS SIGED, ISCAP, PBEA, ISTE+ASCD, AERA, AECT, ACM curricula and CS2023, IEEE Computer Society curriculum and accreditation committee, ABET and CSAB, CSforALL, Code.org (presents as CodeAI), NCWIT, ICER, Computing At School, CSTA Pittsburgh and CSTA Susquehanna Valley chapters; browser read on 2026-11-27, CSforALL left unverified; evidence `evidence/sources/org-*.txt`) are knowledge sources only: not installable, no membership held or inferred, no enrolling, paying, submitting or contacting.
 
 ## Acceptance checks and where their evidence is
 
@@ -103,7 +103,7 @@ done
 
 - Roles: 19 reference-only records (no native agent definitions), none activated by the router, all behaviorally unverified. Each has at least one role-targeted script case that passed on synthetic fixtures, but the fleet's builder graded those scripted skill checks and no independent grader has judged persona behavior, so `validate --strict` refuses a verified claim (it needs a `grader` who is neither the builder nor the role).
 - Skills: 8 installed (unit tests pass on Python 3.9.6 and 3.14.7), none activated, each behaviorally verified on synthetic cases only.
-- NBEA and PBEA pages refused automated fetches (HTTP 403 and 406). Resume: a person opens each page in a browser and records edition, access and license in the registry.
+- NBEA and PBEA refused automated fetches (HTTP 403 and 406) on 2026-11-25; a browser read on 2026-11-27 recorded NBEA's edition, access and license and both organizations. The standards text is licensed and stays out of the rig. CSforALL remains unverified: its current site does not match its earlier description.
 - No NOCTI credential is selected, no district or teaching assignment is known, and the Pennsylvania BCIT academic standards edition is unverified, so those mappings stay gaps.
 - Coverage is `partial` for nine roles whose areas have no demonstrated unit or procedure yet (for example work-based-learning placement, family-language support, lab inventory).
 

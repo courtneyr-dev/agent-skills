@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://pittsburghpa.csteachers.org/
+Result: page loaded; page title: Home - CSTA Pittsburgh
+Facts below are in my own words; no page paragraph is copied.
+- Chapter for CS educators in the Pittsburgh area.
+- Announces votes by 30 October on chapter leadership and on merging Pennsylvania's four CSTA chapters into one statewide chapter; the year is not stated on the page.
+- The about-us path redirected to community.csteachers.org.

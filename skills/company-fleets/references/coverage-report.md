@@ -1,12 +1,12 @@
 # Company-fleets coverage report
 
-Generated 2026-11-27 by `bin/fleet coverage --sync --write` from `registry/requirements.json`, the fleet records and the integration evidence. Coverage, installation, activation and behavioral verification are four separate states: a delivered row means a deliverable exists, not that it was activated or verified.
+Generated 2026-11-29 by `bin/fleet coverage --sync --write` from `registry/requirements.json`, the fleet records and the integration evidence. Coverage, installation, activation and behavioral verification are four separate states: a delivered row means a deliverable exists, not that it was activated or verified.
 
 ## Requirement rows
 
 - Rows: 235 (ids S03 to S11 and ED)
-- Delivered with a deliverable: 216, of which 8 also name a blocker for the part still missing
-- Blocked with an explicit blocker: 19
+- Delivered with a deliverable: 217, of which 9 also name a blocker for the part still missing
+- Blocked with an explicit blocker: 18
 - Assigned without a deliverable: 0
 - Unassigned: 0
 - Rows with neither a deliverable nor a blocker: 0
@@ -226,7 +226,7 @@ No role or skill records `activated`: activation means the router selected it in
 | S10-006 | delivered | `edu-standards-alignment/references/standards-registry.json` |  | fleets/bcit-education/requirements-map.json |
 | S10-007 | delivered | `edu-standards-alignment/scripts/standards_check.py` |  | fleets/bcit-education/requirements-map.json |
 | S10-008 | delivered | `edu-standards-alignment/references/standards-registry.json` |  | fleets/bcit-education/requirements-map.json |
-| S10-009 | blocked |  | NBEA's page returned HTTP 403 to automated fetches on 2026-11-25, so the 2023 edition and licensing are not observed; the ten-area coverage check works (nbea-ten-areas-covered, computing-only-not-bcit). Resume: a person opens nbea.org/business-education-curriculum-standards and records edition, access and license in the registry. | fleets/bcit-education/requirements-map.json |
+| S10-009 | delivered | `edu-standards-alignment/references/standards-registry.json` | Partial: edition and licensing were observed on 2026-11-27 in a browser (2023 edition; purchase, membership or a $3,750 license). The standards text is licensed and is not in the rig, so alignment uses the ten content-area names only; a program that needs the text buys it. | fleets/bcit-education/requirements-map.json |
 | S10-010 | blocked |  | No NOCTI credential category or identifier is selected; the program or teacher chooses one. Until then every NOCTI alignment is a gap and blueprint content stays out of the rig. | fleets/bcit-education/requirements-map.json |
 | S10-011 | delivered | `edu-standards-alignment/scripts/standards_check.py` |  | fleets/bcit-education/requirements-map.json |
 | S10-012 | delivered | `edu-standards-alignment/references/standards-registry.json` |  | fleets/bcit-education/requirements-map.json |

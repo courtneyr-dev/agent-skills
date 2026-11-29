@@ -7,3 +7,13 @@ $ curl -sSL --max-time 30 -H 'Accept: text/html' -o org-pbea2.html https://pbea.
 # run 2026-11-25
 http_code=406 final_url=https://pbea.info/ size=300 (Mod Security block)
 # note: Blocked by the site's Mod Security rule for curl; name, audience and resources NOT verified live.
+
+# Browser read 2026-11-27 (supersedes the 2025-11-25 HTTP 406 log)
+# Method: the in-app browser; no user agent was changed.
+URL: https://pbea.info/
+Result: page loaded; title: Pennsylvania Business Education Association
+Facts in my own words:
+- Pennsylvania association for business teachers in high schools, colleges and other post-secondary programs.
+- Menu lists a 2026 conference (19 to 20 November 2026), a board, awards, a hall of fame, a handbook, a certified-educator program and open BCIT positions.
+- Claims involvement in drafting Pennsylvania's financial education legislation (one personal finance course for graduation from 2026-2027), in writing and posting BCIT state standards, and in PDE committees on student learning objectives.
+- Membership is an online form; no fee shown on the home page.

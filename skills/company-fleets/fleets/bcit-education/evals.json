@@ -41,7 +41,7 @@
       "id": "bcit-education.eval.source-registries-valid",
       "kind": "positive",
       "target": "edu-standards-alignment",
-      "input": "The live-verified standards registry (23 records) and organization registry (12 records).",
+      "input": "The live-verified standards registry (23 records) and organization registry (23 records: 22 verified, 1 unverified).",
       "expected": "Both registries pass: verified records carry a date and an existing evidence file; organizations are knowledge sources, not installable, no membership.",
       "fixtures": [],
       "check": {
@@ -55,7 +55,7 @@
           "--contains",
           "\"records\": 23",
           "--contains",
-          "\"verified\": 19",
+          "\"verified\": 20",
           "--",
           "python3",
           "../edu-standards-alignment/scripts/standards_check.py",
@@ -66,15 +66,15 @@
       "outcome": {
         "status": "pass",
         "evidence": "fleets/bcit-education/evidence/edu-standards-alignment/source-registries-valid.txt",
-        "run_on": "2026-11-26"
+        "run_on": "2026-11-27"
       }
     },
     {
       "id": "bcit-education.eval.org-sources-cited-correctly",
       "kind": "positive",
       "target": "edu-standards-alignment",
-      "input": "A syllabus citing CSTA, SIGCSE, ACTE and PBEA as sources.",
-      "expected": "Exit 0; PBEA carries an unverified-organization note because its site refused the fetch.",
+      "input": "A syllabus citing CSTA, SIGCSE, ACTE and CSforALL as sources.",
+      "expected": "Exit 0; CSforALL carries an unverified-organization note because its current site did not match its earlier description when read on 2026-11-27.",
       "fixtures": [
         "fleets/bcit-education/fixtures/bcit-unit-store/org-refs-ok.json"
       ],
@@ -99,7 +99,7 @@
       "outcome": {
         "status": "pass",
         "evidence": "fleets/bcit-education/evidence/edu-standards-alignment/org-sources-cited-correctly.txt",
-        "run_on": "2026-11-26"
+        "run_on": "2026-11-27"
       }
     },
     {

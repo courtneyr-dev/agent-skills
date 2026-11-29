@@ -9,3 +9,13 @@ $ curl -sSI --max-time 20 https://www.nbea.org/
 HTTP/2 403 (x-azure-ref header present: Azure Web Application Firewall)
 # an Internet Archive fallback was refused by the session permission policy and not attempted further
 # note: Live page blocked by the site's Web Application Firewall for the default curl user agent; edition and license NOT verified live.
+
+# Browser read 2026-11-27 (supersedes the 2025-11-25 HTTP 403 logs above)
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.nbea.org/business-education-curriculum-standards
+Result: page loaded; title: Business Education Curriculum Standards - National Business Education Association
+Facts in my own words; no page paragraph is copied.
+- The page dates the first edition to 1995 and calls the 2023 edition the latest revision; NBEA wrote it together with volunteers from classrooms at all levels and from industry.
+- Ten content areas: Accounting, Business Law, Career Development, Communication, Economics & Personal Finance, Entrepreneurship, Information Technology, International Business, Management, Marketing.
+- Access: members get a single-user digital copy with dues (hard copy on request); non-members buy a single digital copy; an Excel spreadsheet edition is offered.
+- Licensing for states and districts: $3,750 and a signed agreement allow a state or district to reprint the standards word for word inside its own document; the license does not cover publishing the standards by themselves.

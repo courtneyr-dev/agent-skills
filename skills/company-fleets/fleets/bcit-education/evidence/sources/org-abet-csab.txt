@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.abet.org/accreditation/what-is-accreditation/ and https://csab.org/about-us/
+Result: page loaded; page title: What Is Accreditation? - ABET; About Us - CSAB, Inc.
+Facts below are in my own words; no page paragraph is copied.
+- ABET: accreditation is a periodic review of whether programs meet defined quality standards; in the US it is voluntary and run by non-governmental bodies; ABET says it is not a ranking.
+- CSAB: within ABET it leads accreditation of computing degrees (computer science, data science, cybersecurity, information systems, information technology, AI/ML, software engineering) and shares the lead for cybersecurity engineering and systems engineering.
+- CSAB was established by ACM and IEEE-CS in 1985; ASA joined in 2021 and INFORMS in 2024.

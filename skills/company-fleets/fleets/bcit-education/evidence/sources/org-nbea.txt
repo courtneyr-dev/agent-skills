@@ -1,0 +1,9 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.nbea.org/
+Result: page loaded; page title: National Business Education Association | NBEA
+Facts below are in my own words; no page paragraph is copied.
+- A 501(c)(3) nonprofit by its own account; its work for business educators spans standards, research, advocacy, professional development and classroom resources.
+- Home page offers membership starting at $149 a year, a mailing list (KeyingIN newsletter), an online community whose General channel is free and whose other channels are for members, and an events calendar.
+- Teacher-education page (https://www.nbea.org/teacher-education-curriculum-and-program-standards): lists eight preparation areas (professionalism, curriculum development, assessment and instruction, classroom environment, professional communication, relationships with the business community, career development, subject competencies) and says a new edition is due fall 2026.
+- Curriculum standards page (https://www.nbea.org/business-education-curriculum-standards): see org-nbea-standards in nbea-2023.txt.

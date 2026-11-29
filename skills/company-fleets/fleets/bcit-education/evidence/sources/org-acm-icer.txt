@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://icer2026.acm.org/
+Result: page loaded; page title: ICER 2026
+Facts below are in my own words; no page paragraph is copied.
+- 22nd ACM Conference on International Computing Education Research; research papers, doctoral consortium, lightning talks and posters, work in progress.
+- Doctoral consortium and work in progress 11 August 2026 at Uppsala University; main conference 12 to 14 August 2026; a workshop on physical computing on 10 August.
+- Registration shown as closed.

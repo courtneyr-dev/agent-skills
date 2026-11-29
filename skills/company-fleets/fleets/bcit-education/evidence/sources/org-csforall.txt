@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://csforall.org/
+Result: page loaded; page title: CSforALL Bringing Computer Science & AI to Every Student
+Facts below are in my own words; no page paragraph is copied.
+- Home page lists four initiatives: Hour of AI, Unlock8 (make CS a high school requirement), TeachAI and a campaign on the gender gap in CS.
+- https://csforall.org/about redirected to /en-US/about and returned 404.
+- No page read mentions Code.org or CodeAI, a member count or SCRIPT tools; the earlier search summary of a consortium was not confirmed. Status stays unverified.

@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://code.org/en-US/about
+Result: page loaded; page title: About CodeAI - Our Mission, Impact, and Approach | CodeAI
+Facts below are in my own words; no page paragraph is copied.
+- Education nonprofit whose stated aim is that every K-12 student learns AI and computer science.
+- Says Code.org launched in 2013 and became CodeAI; the Hour of Code became the Hour of AI.
+- Offers free curriculum, tools, teacher training and policy work; claims 155M+ students and 3M+ teachers reached (not checked).

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "label": "Source metadata only; no protected standard or assessment text. Follow source_url for the text.",
- "verified_on": "2026-11-25",
+ "verified_on": "2026-11-27",
  "records": [
   {
    "id": "nbea-2023",
@@ -12,7 +12,7 @@
    "authority": "National Business Education Association (NBEA)",
    "title": "National Standards for Business Education",
    "edition": "2023",
-   "edition_status": "unknown",
+   "edition_status": "current",
    "superseded_by": null,
    "id_scheme": null,
    "labels": [
@@ -28,14 +28,14 @@
     "Marketing"
    ],
    "source_url": "https://www.nbea.org/business-education-curriculum-standards",
-   "access": "unknown",
-   "license": "NOT OBSERVED: the live page returned HTTP 403 (Azure Web Application Firewall) to the default curl user agent on 2026-11-25. The task prompt states the page identifies the 2023 edition and describes licensing.",
-   "permitted_use": "Link to the source and use the ten content-area names as coverage labels. Do not store, quote or map standard text or identifiers until a human confirms access and license on the live page.",
+   "access": "restricted",
+   "license": "All rights reserved by NBEA (not a public license). Read 2026-11-27: a member gets a single-user digital copy with dues; a non-member buys a single digital copy; a spreadsheet edition is sold; a license for verbatim inclusion in state, district or similar documents costs $3,750 with a signed agreement, allows unlimited reprints and distribution, and does not allow reproducing the standards alone.",
+   "permitted_use": "Link to the source and use the ten content-area names as coverage labels. Do not store, quote or map standard text or identifiers; the text is licensed. A program that needs the text buys a copy or a license.",
    "bundle_text": false,
-   "status": "unreachable",
-   "verified_on": null,
+   "status": "verified",
+   "verified_on": "2026-11-27",
    "evidence": "fleets/bcit-education/evidence/sources/nbea-2023.txt",
-   "notes": "Edition 2023 and the ten content-area labels come from the task prompt (research baseline 2026-11-25), not from a live fetch. Resume: a human opens the page in a browser and records edition, access and license."
+   "notes": "Page read in the in-app browser on 2026-11-27: first published 1995, the 2023 edition is the most recent revision, built on ten content areas (Accounting, Business Law, Career Development, Communication, Economics & Personal Finance, Entrepreneurship, Information Technology, International Business, Management, Marketing) with learning outcomes and performance expectations across grade levels. Edition currency is the page's own statement. The teacher-education standards page says a new edition is due fall 2026 (not registered here). Purchase, membership or licensing is the user's decision."
   },
   {
    "id": "nocti-blueprints",

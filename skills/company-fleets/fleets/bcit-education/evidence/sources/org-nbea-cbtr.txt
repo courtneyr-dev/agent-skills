@@ -3,3 +3,12 @@ $ curl -sSL --max-time 30 -o <page> -w 'http_code=%{http_code} final_url=%{url_e
 http_code=403 final_url=https://www.nbea.org/council-for-business-teaching-and-research-cbtr size=69
 L1: This request has been blocked by the Web Application Firewall policy.
 # note: Blocked by the NBEA Web Application Firewall (403) for the default curl user agent; name and resources NOT verified live.
+
+# Browser read 2026-11-27 (supersedes the 2025-11-25 HTTP 403 log, kept in git history)
+# Method: the in-app browser; no user agent was changed.
+URL: https://www.nbea.org/council-for-business-teaching-and-research-cbtr
+Result: page loaded; title: Council for Business Teaching and Research (CBTR) - National Business Education Association
+Facts in my own words:
+- Council for the post-secondary community of NBEA; formerly ABTR; formed from ARBE and NABTE; a notice says NABTE, ARBE, Delta Pi Epsilon and ABTR consolidated into NBEA and CBTR.
+- Offers the Journal of Research in Business Education, the Business Education Research Conference and the National Business Honor Society-Collegiate.
+- Affiliation costs $60 a year as an add-on to NBEA Professional Membership; no institutional memberships.

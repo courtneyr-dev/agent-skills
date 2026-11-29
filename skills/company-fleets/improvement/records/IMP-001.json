@@ -24,11 +24,16 @@
     "cases": "improvement/cases/IMP-001.json",
     "thresholds": {"original": "all pass after, all fail before", "min_fresh_pass": 5, "regression": "no case that passed before fails after"}
   },
-  "review": null,
+  "review": {
+    "reviewer": "maintainer",
+    "verdict": "approve",
+    "reviewed_on": "2026-11-28",
+    "notes": "Written by Claude on the maintainer's explicit instruction. Evidence behind it: the 2026-11-26 evaluation (original case plus 5 of 5 fresh cases pass, 0 regressions), the pull request that applied the patch in the private canonical source (CI green; 136 foundation tests on the merged result), and a scan of five sample lines that flags the export and go-live lines and leaves 'set up the live demo' and 'take notes about public comments' alone. Residual risk: a scanner flags lines for a person to read and is not a block, and phrasings the regexes do not know still pass."
+  },
   "promotion": {
     "mechanism": "git in the repository that holds the skills (the rig's update mechanism for original skills; skill-sync carries upstream skills only)",
     "command": "cd <skills-root> && patch -p1 -i company-fleets/improvement/patches/IMP-001.patch && git commit, then set promotion.commit",
-    "commit": null
+    "commit": "49a0fe35"
   },
   "rollback": {
     "command": "cd <skills-root> && patch -R -p1 -i company-fleets/improvement/patches/IMP-001.patch, or git revert <promotion.commit>",

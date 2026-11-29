@@ -1,0 +1,7 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://ncwit.org/
+Result: page loaded; page title: NCWIT - Revolutionizing the Face of Technology
+Facts below are in my own words; no page paragraph is copied.
+- Home page features workforce development ideas, the Aspirations in Computing (AiC) community (30,000+ members claimed), the NCWIT Learning Lab and Counselors for Careers in STEM.
+- Counselor program claims 25,000+ counselors trained and reach of nearly 11 million students (not checked).

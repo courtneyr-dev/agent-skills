@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.acm.org/education/curricula-recommendations
+Result: page loaded; page title: Curricula Recommendations
+Facts below are in my own words; no page paragraph is copied.
+- ACM page listing curriculum reports by discipline: overview CC2020; computer science (CS2023, CS2013, CS2008 update, CC2001); cybersecurity (CSEC2017 and supplement); data science (CCDS2021); information systems (IS2020, IS2010, IS2002, MSIS2016, MSIS2006); information technology (IT2017, IT2008); software engineering (SE2014, GSwE2009, SE2004); computer engineering (CE2016, CE2004); associate-degree and transfer guidance.
+- K-12 section points to the CSTA K-12 CS Standards, 2017 edition.
+- Automated fetches returned HTTP 403 on 2026-11-27; the browser pane loaded it.

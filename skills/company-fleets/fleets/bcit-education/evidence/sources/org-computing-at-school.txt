@@ -1,0 +1,8 @@
+# Browser read 2026-11-27
+# Method: the in-app browser (a real browser pane), not a script; no user agent was changed.
+URL: https://www.computingatschool.org.uk/about-us
+Result: page loaded; page title: About Us
+Facts below are in my own words; no page paragraph is copied.
+- Community of professional practice for computing educators, powered by BCS, The Chartered Institute for IT; volunteer-run.
+- Claims it gave 141,000+ teachers access to CPD and resources and links to GCSE computing entry growth (not checked).
+- Stated mission, paraphrased: equip every computing teacher to teach lessons that are engaging, inclusive and effective, and to feel confident doing it.
