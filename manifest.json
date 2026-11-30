@@ -1,7 +1,7 @@
 {
   "name": "agent-skills",
   "version": "1.1.1",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "description": "Portable agent skills for any SKILL.md-compatible coding agent, plus a manifest of external skills installed from their own upstreams.",
   "skill_format": "https://code.claude.com/docs/en/skills",
   "skills": [
@@ -1656,6 +1656,21 @@
       "license_note": "Part of pstack by poteto — MIT, per `pstack/LICENSE` in cursor/plugins. The repo has no root license, so the license lives per plugin directory. Redistribution is permitted with the copyright notice and license text. courtneyr-dev/plugins is a fork carrying a Claude Code vocabulary port; the skills themselves are unchanged in authorship.",
       "description": "Configure which model and effort pstack uses per role by rewriting the pack's ~/.claude/skills/poteto-mode/references/models.md. Use for /setup-pstack, \"configure pstack models\", or changing pstack's model choices.",
       "copyright": "Copyright (c) 2026 Lauren Tan (poteto)"
+    },
+    {
+      "name": "show-me",
+      "kind": "external",
+      "source": {
+        "repo": "humanlayer/skills",
+        "path": "plugins/show-me/skills/show-me",
+        "ref": "main",
+        "pinned": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329"
+      },
+      "license": "MIT",
+      "redistributable": true,
+      "license_note": "Redistribution requires the copyright notice and license text.",
+      "copyright": "Copyright (c) 2026 HumanLayer",
+      "description": "Use when you want a visual explanation of the current topic. Show a diagram, a code sketch, or a focused HTML page."
     },
     {
       "name": "show-me-your-work",
@@ -6653,6 +6668,13 @@
       "note": "2 skills in this manifest link here, pinned at 5e30fa5c867b. Linked, never copied; descriptions are trimmed from each skill's own frontmatter."
     },
     {
+      "work": "humanlayer/skills",
+      "author": "HumanLayer",
+      "license": "MIT",
+      "source": "https://github.com/humanlayer/skills",
+      "note": "Show Me links to its upstream source at 4d69d20f6e9b."
+    },
+    {
       "work": "kanopi/cms-cultivator",
       "author": "Kanopi Studios",
       "license": "GPL-2.0-or-later",
@@ -6733,7 +6755,7 @@
   "source_policy": "Every entry points at the ORIGINAL source, never an intermediary. Where a skill reached this machine through a fork or a collection, the manifest names the upstream that actually published it and the fork is recorded separately. Two checks make that reliable: read the upstream's own credits before treating it as the origin, and never conclude 'no license' from the repo root alone — cursor/plugins has no root LICENSE but licenses each plugin directory, so the root check reports unlicensed for 44 skills that are in fact MIT.",
   "counts": {
     "vendored": 75,
-    "external": 340,
+    "external": 341,
     "external_unverified": 4,
     "_note": "Repository truth. Derived from manifest.skills and skills/ on disk; validated in CI."
   },
