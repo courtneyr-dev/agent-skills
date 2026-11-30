@@ -1,0 +1,50 @@
+{
+  "lexical.stock_opening": {
+    "trigger": "In today’s fast-paced world, records matter.",
+    "control": "The intake log contains 12 requests."
+  },
+  "lexical.frequency": {
+    "trigger": "The offering reimagines outreach and reimagines onboarding.",
+    "control": "The report uses the term tenant for a tenant boundary."
+  },
+  "rhetorical.negative_parallelism": {
+    "trigger": "It’s not a change, it’s a transformation.",
+    "control": "The timeout measures elapsed time."
+  },
+  "rhetorical.inflated_importance": {
+    "trigger": "This meeting changes the course of history.",
+    "control": "The vote moves the renewal deadline to May."
+  },
+  "rhetorical.mechanical_parallelism": {
+    "trigger": "Every line ends with three vague virtues.",
+    "control": "Open the file, validate the schema, and run the test."
+  },
+  "structural.repeated_structure": {
+    "trigger": "Each section restates the same introduction and conclusion.",
+    "control": "Each endpoint lists request fields in the same order."
+  },
+  "semantic.empty_commentary": {
+    "trigger": "This only underscores how important the topic is.",
+    "control": "The cap prevents retries after the third failure."
+  },
+  "semantic.unsupported_significance": {
+    "trigger": "The change will transform adoption in every market.",
+    "control": "The pilot measured adoption in two offices."
+  },
+  "epistemic.unattributed_authority": {
+    "trigger": "Experts agree that the setting is safe.",
+    "control": "The 2025 trial cites the result in table 2."
+  },
+  "epistemic.unsupported_inference": {
+    "trigger": "The alarm rang and traffic fell, so the alarm caused the drop.",
+    "control": "The controlled trial isolates the change in table 2."
+  },
+  "voice.changed_meaning": {
+    "trigger": "Maybe we should try it. → We must adopt it.",
+    "control": "I tried it on Friday. → On Friday, I tried it."
+  },
+  "reader.unneeded_context": {
+    "trigger": "Before the steps, repeat the result from the heading.",
+    "control": "Include the project name so the excerpt can stand alone."
+  }
+}

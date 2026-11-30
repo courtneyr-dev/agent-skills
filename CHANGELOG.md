@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add `editorial-quality`: versioned editorial rules, local prose signals, descriptive profiles,
+  and source and voice comparison for targeted revisions.
+
 ## 1.1.1 — 2026-11-29
 
 ### Added
