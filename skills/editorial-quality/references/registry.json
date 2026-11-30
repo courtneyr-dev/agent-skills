@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "lexical.stock_opening",
+      "name": "Stock opening",
+      "category": "lexical",
+      "method": "regex",
+      "concern": "The opener generalizes before naming the subject.",
+      "class": "potential pattern",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A quoted example or a discussion of the phrase."
+      ],
+      "remediation": "Begin with the subject and a relevant fact.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "lexical.stock_opening"
+      ],
+      "pattern": "\\bin today[’']s fast[- ]paced world\\b"
+    },
+    {
+      "id": "lexical.frequency",
+      "name": "Vocabulary frequency",
+      "category": "lexical",
+      "method": "review",
+      "concern": "Repeated words may obscure specific observations or reflect necessary terminology.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Required terminology and the author's normal vocabulary."
+      ],
+      "remediation": "Compare comparable texts and identify where a more specific word helps.",
+      "provenance": [
+        "https://doi.org/10.1126/sciadv.adt3813"
+      ],
+      "fixtures": [
+        "lexical.frequency"
+      ]
+    },
+    {
+      "id": "rhetorical.negative_parallelism",
+      "name": "Repeated contrast",
+      "category": "rhetorical",
+      "method": "regex",
+      "concern": "A contrast may repeat the framing without supporting the distinction.",
+      "class": "potential pattern",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Technical corrections, genuine distinctions, and intentional emphasis."
+      ],
+      "remediation": "State the difference and its consequence, or retain it if the distinction matters.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "rhetorical.negative_parallelism"
+      ],
+      "pattern": "\\b(?:it[’']s|it is) not [^.!?\\n]{1,80}, (?:it[’']s|it is) [^.!?\\n]{1,80}"
+    },
+    {
+      "id": "rhetorical.inflated_importance",
+      "name": "Inflated importance",
+      "category": "rhetorical",
+      "method": "review",
+      "concern": "A claim of historic importance or emotional impact needs evidence of its scale.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Expressive language that serves the intended audience."
+      ],
+      "remediation": "Name the observed change and who it affects.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "rhetorical.inflated_importance"
+      ]
+    },
+    {
+      "id": "rhetorical.mechanical_parallelism",
+      "name": "Mechanical parallelism",
+      "category": "rhetorical",
+      "method": "review",
+      "concern": "Repeated triads, contrasts, questions, or parallel sentences can suggest relationships the text does not establish.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Three independent steps or deliberate emphasis."
+      ],
+      "remediation": "Keep parallel elements when they identify distinct concepts or actions.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "rhetorical.mechanical_parallelism"
+      ]
+    },
+    {
+      "id": "structural.repeated_structure",
+      "name": "Repeated structure",
+      "category": "structural",
+      "method": "review",
+      "concern": "Repeated headings, summaries, or uniform paragraphs may hide the order the reader needs.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A reference template, lesson sequence, or accessible orientation cue."
+      ],
+      "remediation": "Group information by purpose and keep necessary repetition.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "structural.repeated_structure"
+      ]
+    },
+    {
+      "id": "semantic.empty_commentary",
+      "name": "Empty commentary",
+      "category": "semantic",
+      "method": "review",
+      "concern": "The sentence gives the reader no additional fact, mechanism, or useful interpretation.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A transition that establishes a genuine relationship."
+      ],
+      "remediation": "Name the information that belongs here or remove the repetition.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "semantic.empty_commentary"
+      ]
+    },
+    {
+      "id": "semantic.unsupported_significance",
+      "name": "Unsupported significance",
+      "category": "semantic",
+      "method": "review",
+      "concern": "A vague or falsely precise claim can outrun the available observations.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A named prediction with its assumptions and range."
+      ],
+      "remediation": "State the mechanism, supported scope, and uncertainty.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "semantic.unsupported_significance"
+      ]
+    },
+    {
+      "id": "epistemic.unattributed_authority",
+      "name": "Unattributed authority",
+      "category": "epistemic",
+      "method": "regex",
+      "concern": "A phrase invokes authority without naming the source in the matched span.",
+      "class": "potential pattern",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A named study or source elsewhere in the passage."
+      ],
+      "remediation": "Check the surrounding attribution and link the actual source or qualify the claim.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "epistemic.unattributed_authority"
+      ],
+      "pattern": "\\b(?:experts agree|studies (?:show|prove))\\b"
+    },
+    {
+      "id": "epistemic.unsupported_inference",
+      "name": "Unsupported inference",
+      "category": "epistemic",
+      "method": "review",
+      "concern": "Causal claims, motives, consensus, paraphrases, and comparisons can misstate evidence.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "A scoped causal claim supported by a matching study."
+      ],
+      "remediation": "Verify the source and preserve its limits, chronology, and causal direction.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "epistemic.unsupported_inference"
+      ]
+    },
+    {
+      "id": "voice.changed_meaning",
+      "name": "Changed voice or meaning",
+      "category": "voice",
+      "method": "review",
+      "concern": "A revision can change the claim, uncertainty, voice, or relationship with the reader.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Changes to tone that the author specifically requests."
+      ],
+      "remediation": "Retain the author's stance, humor, lived experience, and technical language.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "voice.changed_meaning"
+      ]
+    },
+    {
+      "id": "reader.unneeded_context",
+      "name": "Unneeded context",
+      "category": "reader",
+      "method": "review",
+      "concern": "Repeated background, answers, recommendations, caveats, or tangents can interrupt the task.",
+      "class": "uncertain finding",
+      "severity": "contextual",
+      "uncertainty": "Requires review of the passage, purpose, and sources.",
+      "evidence": "Cite the passage and the relevant context or missing source.",
+      "genres": [
+        "context-dependent"
+      ],
+      "exceptions": [
+        "Context needed for a standalone excerpt or unfamiliar reader."
+      ],
+      "remediation": "Keep what the reader needs to understand or act.",
+      "provenance": [
+        "https://vault.hatchconference.com/2026/don-t-write-like-a-robot/"
+      ],
+      "fixtures": [
+        "reader.unneeded_context"
+      ]
+    }
+  ]
+}

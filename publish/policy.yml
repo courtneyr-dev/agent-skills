@@ -25,6 +25,9 @@ defaults:
       so a new private file cannot leak by appearing on disk. A PUBLIC file that is not declared is an
       error, so a stale or hand-added public file cannot hide either. Fail closed in both directions.
 skills:
+  editorial-quality:
+    mode: public-authored
+    reason: Original portable editorial workflow, local linter, and synthetic controls.
   anti-slop-git-writing:
     mode: generated
     source: anti-slop-git-writing

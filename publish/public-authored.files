@@ -1102,3 +1102,9 @@ job-search/references/sources.md
 readwise-methods-review/triage.py
 wiki-cycle/.gitignore
 wiki-cycle/references/wikis.example.yml
+editorial-quality/references/registry.json
+editorial-quality/references/review.md
+editorial-quality/scripts/editorial.py
+editorial-quality/tests/fixtures.json
+editorial-quality/tests/test_editorial.py
+editorial-quality/tests/audit-fixture.md

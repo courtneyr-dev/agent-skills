@@ -345,6 +345,16 @@
       "example": "\"help our facilitators run this workshop\" → a guide with design rationale, a modeled example and a plan for transfer evidence."
     },
     {
+      "name": "editorial-quality",
+      "kind": "vendored",
+      "path": "skills/editorial-quality",
+      "license": "MIT",
+      "redistributable": true,
+      "description": "Audit prose, edit for substance or voice, verify a revision against its sources, profile a writing corpus, explain a finding, or maintain the editorial rules.",
+      "summary": "Check prose with a local linter and contextual editorial review.",
+      "example": "“Audit this draft without editing” → located signals, supported findings, and intentional controls."
+    },
+    {
       "name": "email-draft-review",
       "kind": "vendored",
       "path": "skills/email-draft-review",
@@ -6473,6 +6483,7 @@
       "description": "Drafting and de-slopping prose, docs, commits, and long-form content.",
       "skills": [
         "anti-slop-git-writing",
+        "editorial-quality",
         "email-draft-review",
         "field-notes-draft",
         "learning-path",
@@ -6754,7 +6765,7 @@
   ],
   "source_policy": "Every entry points at the ORIGINAL source, never an intermediary. Where a skill reached this machine through a fork or a collection, the manifest names the upstream that actually published it and the fork is recorded separately. Two checks make that reliable: read the upstream's own credits before treating it as the origin, and never conclude 'no license' from the repo root alone — cursor/plugins has no root LICENSE but licenses each plugin directory, so the root check reports unlicensed for 44 skills that are in fact MIT.",
   "counts": {
-    "vendored": 75,
+    "vendored": 76,
     "external": 341,
     "external_unverified": 4,
     "_note": "Repository truth. Derived from manifest.skills and skills/ on disk; validated in CI."
@@ -6774,7 +6785,7 @@
     "authority": "publish/policy.yml",
     "_note": "Publication mode (generated vs public-authored) is owned by publish/policy.yml, not by this manifest. CI validates that the two agree; it is never declared twice.",
     "generated": 67,
-    "public_authored": 8
+    "public_authored": 9
   },
   "skill_roots": {
     "_note": "~/.agents/skills is a neutral cross-agent mount, NOT automatically the canonical source. Its entries may be real skills or links to canonical sources owned elsewhere.",
