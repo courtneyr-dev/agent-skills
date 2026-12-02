@@ -861,6 +861,8 @@ These belong to their authors and are never copied here. Each links to the **ori
 | [`motion-design`](https://github.com/zstvns/design-skills/tree/main/skills/motion-design) | [zstvns/design-skills](https://github.com/zstvns/design-skills) | MIT<br>Copyright (c) 2026 Zach Stevens |
 | [`product-film`](https://github.com/zstvns/design-skills/tree/main/skills/product-film) | [zstvns/design-skills](https://github.com/zstvns/design-skills) | MIT<br>Copyright (c) 2026 Zach Stevens |
 | [`web-design`](https://github.com/zstvns/design-skills/tree/main/skills/web-design) | [zstvns/design-skills](https://github.com/zstvns/design-skills) | MIT<br>Copyright (c) 2026 Zach Stevens |
+| [`impeccable`](https://github.com/pbakaus/impeccable/tree/8276671b6b55eba5c11194b0e47e95426c69cf55/.agents/skills/impeccable) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0<br>Copyright 2025 Paul Bakaus |
+
 
 ## gstack suite (58)
 
@@ -869,6 +871,15 @@ Installed by [gstack](https://github.com/garrytan/gstack) itself (MIT). Members:
 ## PMO Platform suite (55)
 
 Installed by [PMO Platform](https://github.com/cody-hutson/pmo-platform)'s own installer into a Claude Code workspace. Business Source License 1.1: source-available, not open source, so it is never redistributed here. The license allows non-production, personal, educational and internal business use and becomes Apache-2.0 on 2030-05-27. Members: `adr-helper`, `artifact-generator`, `artifact-lint`, `build-reviewer`, `change-management`, `comms-writer`, `context-budget-auditor`, `daily-status`, `delivery-engine`, `eval-writer`, `file-router`, `finops-usage-extractor`, `generated-cleanup`, `health-check`, `implementation-planner`, `intake-desk`, `pipeline-triage`, `pmo-architect`, `pmo-business-analyst`, `pmo-data-engineer`, `pmo-devops-sre`, `pmo-knowledge-manager`, `pmo-ocm-lead`, `pmo-portfolio-manager`, `pmo-principal-engineer`, `pmo-process-designer`, `pmo-product-owner`, `pmo-program-coordinator`, `pmo-program-manager`, `pmo-project-manager`, `pmo-qa-auditor`, `pmo-qa-lead`, `pmo-release-manager`, `pmo-release-train-engineer`, `pmo-scrum-master`, `pmo-skill-editor`, `pmo-skill-refiner`, `pmo-skill-router`, `pmo-software-engineer`, `pmo-technical-analyst`, `pmo-technical-program-manager`, `pmo-tier-1-support`, `pmo-tier-2-support`, `pmo-wms-specialist`, `ppm-agent`, `project-initiator`, `prompt-builder`, `release-executor`, `release-hub`, `release-planner`, `roadmap-curator`, `session-retro`, `skill-compliance-auditor`, `tracker-manager`, `weekly-status-rollup`
+
+## External design skill suites
+
+Each link opens the published skill directory at the cataloged revision. The member lists are in [manifest.json](../manifest.json).
+
+| Suite | Skills | License |
+|---|---:|---|
+| [Meng To Skills](https://github.com/MengTo/skills/tree/5521c162a09dece59a6b4fa36fbadd31cd9e5f69/agent-skills) | 242 | MIT |
+| [OpenDesign functional skills](https://github.com/nexu-io/open-design/tree/829d4c6386089cbbbcf18b85220a1848f8409a3c/skills) | 169 | Apache-2.0 with per-skill terms |
 
 ## Withheld — provenance unresolved (4)
 
