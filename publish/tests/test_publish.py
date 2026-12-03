@@ -125,8 +125,10 @@ class PublicAuthoredProtection(unittest.TestCase):
 
     def test_job_search_has_no_canonical_and_is_fine(self):
         self.assertEqual(self.pol["skills"]["job-search"]["mode"], "public-authored")
-        self.assertFalse(os.path.exists(P.source_path(self.pol, "job-search")))
-        _, _, problems = P.plan(self.pol)
+        with tempfile.TemporaryDirectory() as canonical:
+            pol = dict(self.pol, canonical_root=canonical)
+            self.assertFalse(os.path.exists(P.source_path(pol, "job-search")))
+            _, _, problems = P.plan(pol)
         self.assertFalse([p for p in problems if p.startswith("job-search")])
 
     def test_missing_mode_fails_closed(self):
