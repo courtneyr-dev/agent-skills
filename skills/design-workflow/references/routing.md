@@ -1,6 +1,6 @@
 # Specialist routing
 
-Use one entry point and load the applicable role and project sources for the work. In a fleet workload, resolve the named fleet and workload first. Use its coordinator and handoff checks for dispatch and acceptance. These are assignments within that workload.
+Use one entry point and load the applicable role and project sources. In a fleet workload, resolve the named fleet and workload first. Its coordinator assigns roles and records the handoff. The existing dispatcher owns execution and the named acceptance owner decides on the artifact.
 
 | Assignment | Inputs and work | Output and review |
 |---|---|---|
@@ -11,6 +11,25 @@ Use one entry point and load the applicable role and project sources for the wor
 | Art direction and editorial production | Resolve approved references, composition, representation, exact lettering, and delivery size. Preserve character and device continuity. | Brief, editable source or production artifact, panel sequence, and focused revision record. Escalate identity changes to the brand owner. |
 | Data visualization and design education | Identify the claim or learning objective, audience, and source data. Use an accessible chart or editable diagram with a text equivalent. | Artifact with source, units or labels, and equivalent explanation. Escalate data or instructional assumptions to the subject owner. |
 | Independent design and accessibility review | Inspect candidate, acceptance criteria, project specification, and required states. Use reproducible checks and human testing where needed. | Findings with evidence, criterion, severity and next action. Report unchecked behavior and route acceptance to its owner. |
+
+## Choose the scope of the workflow
+
+| Task | Stages to run | Evidence to hand off |
+|---|---|---|
+| Quick refinement with a settled brief | Confirm scope and the affected design rule. Make the change, verify the affected state, and record the decision. | Before and after evidence with the tested state and revision. Apply the project’s review rule. |
+| Routine implementation | Intake, brief, requirements and brand constraints, specification, implementation, verification, remediation, and owner acceptance. Reuse the project’s research and design system. | Current component or content source, named state and viewport checks, and unresolved findings. |
+| Complex work with unresolved decisions | Capture evidence and use Wayfinder to track the decisions that block a spec. Hand the accepted spec to the project’s delivery workflow. | Decision links, versioned spec, verification criteria, and limits. |
+| Creative exploration | Establish intent and criteria, explore distinct directions, compare each against the same task, and prototype the chosen direction. | Reviewed alternatives, reason for selection, and the approved brief. If selection authority is missing, ask the project owner to name it before implementation. |
+| High-risk or unfamiliar interaction | Include research, recovery and access states, independent critique, accessibility and usability evaluation, and actual artifact verification. Track revisions to the tested artifact. | Evidence tied to the current revision, open human checks, and the owner’s decision. Stop at missing authority, unresolved risk, or the agreed revision limit. |
+
+Attach the decision and evidence to the existing project record. Use the project’s regression or design-debt tracker after delivery. Carry observed gaps into the next fixture or retrospective.
+
+## Use the existing delivery handoff
+
+- Apply pstack’s practice of testing the smallest useful change before expanding it. Keep the observed result in the project’s decision record.
+- Use Wayfinder for multi-session decisions. Move the accepted requirement into the project’s versioned specification before assigning implementation.
+- When factory-rig owns delivery, hand it the accepted specification and verification criteria. Its dispatcher assigns the work. Noodle executes under that dispatcher where selected.
+- When T3 owns the work item, use the existing thread or delegated task for the handoff. Send the scope, candidate revision, evidence to verify, and stop condition. Record acceptance with the named owner.
 
 ## Project routing examples
 
