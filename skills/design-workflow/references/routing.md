@@ -31,6 +31,17 @@ Attach the decision and evidence to the existing project record. Use the project
 - When factory-rig owns delivery, hand it the accepted specification and verification criteria. Its dispatcher assigns the work. Noodle executes under that dispatcher where selected.
 - When T3 owns the work item, use the existing thread or delegated task for the handoff. Send the scope, candidate revision, evidence to verify, and stop condition. Record acceptance with the named owner.
 
+## Design in existing fleet workloads
+
+Resolve the profile and workload through Company Fleets. Use the roles and skills returned for that combination. If the resolver refuses it, ask the coordinator which authorized workload owns the request. When a workload needs design review beyond its attached skills, the coordinator can request a scoped Design Workflow review and name its reviewer and acceptance owner.
+
+| Design task | Example profile and workload | Existing assignment |
+|---|---|---|
+| Design-system review | `agency` and `agency.workload.brand-and-design-system` | The engagement director coordinates. The UX/UI designer receives Design Workflow. |
+| Service catalogue or early product design | `enterprise` and `hosting.workload.service-catalogue`, or `product` and `product.workload.discovery` | The hosting service designer maps customer and support needs. The product UX and content designer works from discovery evidence. |
+| Accessibility, localization, or rebrand review | `enterprise` and `consultancies.workload.accessibility-engagement`, or `agency` and `consultancies.workload.localization` or `consultancies.workload.rebrand` | The practice coordinator routes work to the named auditor, localization reviewer, or rebrand designer. Keep independent review and human locale review where the workload requires them. |
+| Editable worked example or accessible lesson | `devrel` and `devrel.workload.docs-and-workshop`, or `devrel` and `instructional-design.workload.course-build` | The developer educator prepares the workshop material. The accessible media designer works within the course build. Give diagrams a text equivalent and verify the rendered version. |
+
 ## Project routing examples
 
 - For an offline application, trace first visit without a cached shell, connection loss during work, recovery, and duplicate-submission handling through the established application fixture.
