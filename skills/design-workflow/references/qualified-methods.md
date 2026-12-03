@@ -34,5 +34,6 @@ Choose a method according to the evidence the brief calls for. The links identif
 | Reference | Supported use |
 |---|---|
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design/blob/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6/skills/diagram-design/SKILL.md) | Keep a semantic fidelity ledger and inspect the render. Use explicit SVG marker and stroke attributes for the static geometry checker. |
+| [Baoyu Article Illustrator](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-article-illustrator/SKILL.md) | Pin each figure to a source passage, save its render prompt, and verify every visible label and relationship. Preserve equivalent text in the article and check the output at its target size. |
 | [Baoyu Comic](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/skills/baoyu-comic/SKILL.md) | Use the storyboard-only route with approved material, exact text, reading order, and specific continuity constraints. Verify images separately. |
 | [Hallmark](https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/SKILL.md) | Use the layout draw and rendered floor checks on authorized material. Inspect runtime overflow and review genre judgments against the brief. |
