@@ -1108,3 +1108,8 @@ editorial-quality/scripts/editorial.py
 editorial-quality/tests/fixtures.json
 editorial-quality/tests/test_editorial.py
 editorial-quality/tests/audit-fixture.md
+design-workflow/fixtures/covered.json
+design-workflow/fixtures/incomplete.json
+design-workflow/fixtures/offline.txt
+design-workflow/references/routing.md
+design-workflow/scripts/check_review.py

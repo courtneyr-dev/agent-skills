@@ -1,10 +1,34 @@
 {
   "name": "agent-skills",
   "version": "1.1.1",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "description": "Portable agent skills for any SKILL.md-compatible coding agent, plus a manifest of external skills installed from their own upstreams.",
   "skill_format": "https://code.claude.com/docs/en/skills",
   "skills": [
+    {
+      "name": "design-workflow",
+      "kind": "vendored",
+      "path": "skills/design-workflow",
+      "license": "MIT",
+      "redistributable": true,
+      "description": "Route interface design, design critique, missing states, editorial illustration, visual learning, or design-system work through project rules and artifact verification.",
+      "summary": "Choose a design specialist, bind review to actual artifacts and required states, and preserve the existing delivery owner.",
+      "example": "\"Critique this interface\" → evidence tied to a revision, state, and acceptance criterion."
+    },
+    {
+      "name": "state-inventory",
+      "kind": "external",
+      "source": {
+        "repo": "mmmtheory/Skillset",
+        "path": "skills/state-inventory",
+        "ref": "main",
+        "pinned": "8c10ffe5fcfbd926c69d5fa652da637dd037813f"
+      },
+      "license": "MIT",
+      "redistributable": true,
+      "copyright": "Copyright (c) 2026 Matthias Schmutz",
+      "description": "Derive interaction states, prioritize recovery, and check the resulting state inventory."
+    },
     {
       "name": "agency-engagement-gate",
       "kind": "vendored",
@@ -6979,6 +7003,7 @@
         "community-moderation-review",
         "community-operating-kit",
         "company-fleets",
+        "design-workflow",
         "consult-compliance-engagement",
         "consult-email-send-gate",
         "consult-i18n-check",
@@ -7245,8 +7270,8 @@
   ],
   "source_policy": "Every entry points at the ORIGINAL source, never an intermediary. Where a skill reached this machine through a fork or a collection, the manifest names the upstream that actually published it and the fork is recorded separately. Two checks make that reliable: read the upstream's own credits before treating it as the origin, and never conclude 'no license' from the repo root alone — cursor/plugins has no root LICENSE but licenses each plugin directory, so the root check reports unlicensed for 44 skills that are in fact MIT.",
   "counts": {
-    "vendored": 76,
-    "external": 342,
+    "vendored": 77,
+    "external": 343,
     "external_unverified": 4,
     "_note": "Repository truth. Derived from manifest.skills and skills/ on disk; validated in CI."
   },
@@ -7265,7 +7290,7 @@
     "authority": "publish/policy.yml",
     "_note": "Publication mode (generated vs public-authored) is owned by publish/policy.yml, not by this manifest. CI validates that the two agree; it is never declared twice.",
     "generated": 67,
-    "public_authored": 9
+    "public_authored": 10
   },
   "skill_roots": {
     "_note": "~/.agents/skills is a neutral cross-agent mount, NOT automatically the canonical source. Its entries may be real skills or links to canonical sources owned elsewhere.",

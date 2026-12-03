@@ -1,0 +1,6 @@
+{
+  "producer": "synthetic-maker",
+  "reviewer": "synthetic-maker",
+  "required_states": ["offline", "retry"],
+  "captures": {"offline": "offline.txt"}
+}

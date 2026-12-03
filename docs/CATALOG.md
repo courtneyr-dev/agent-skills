@@ -3,6 +3,12 @@
 Everything, grouped by install path. Back to the [README](../README.md), or use the
 [searchable version](https://courtneyr-dev.github.io/agent-skills/).
 
+## Design workflow — `-p fleets`
+
+[Design workflow](../skills/design-workflow/) routes design and critique to the project’s rules and checks review receipts for state coverage.
+
+[State inventory by Matthias Schmutz](https://github.com/mmmtheory/Skillset/tree/8c10ffe5fcfbd926c69d5fa652da637dd037813f/skills/state-inventory) derives states from actual operations and checks recovery copy. MIT.
+
 ## WordPress sites — `-p wordpress`
 
 Building and auditing a running WordPress site. Plugin and theme *development* skills live in the wp-dev-prompts companion repo below, and release testing in wp-release-audit-method — both linked with one-line installs.

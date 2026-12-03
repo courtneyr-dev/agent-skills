@@ -25,6 +25,9 @@ defaults:
       so a new private file cannot leak by appearing on disk. A PUBLIC file that is not declared is an
       error, so a stale or hand-added public file cannot hide either. Fail closed in both directions.
 skills:
+  design-workflow:
+    mode: public-authored
+    reason: original generic design workflow and synthetic review fixtures
   editorial-quality:
     mode: public-authored
     reason: Original portable editorial workflow, local linter, and synthetic controls.

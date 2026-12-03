@@ -1,0 +1,1 @@
+Synthetic offline capture placeholder for the receipt checker.

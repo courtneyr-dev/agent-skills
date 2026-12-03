@@ -901,6 +901,10 @@
       ],
       "skills": [
         {
+          "id": "design-workflow",
+          "provenance": "local: design brief, state coverage and review evidence"
+        },
+        {
           "id": "web-design",
           "provenance": "upstream: zstvns/design-skills @d612aa928d7e, MIT (Zach Stevens), installed",
           "blocked_reason": "external: install from zstvns/design-skills; see the catalog"
