@@ -28,6 +28,7 @@ Choose a method according to the evidence the brief calls for. The links identif
 | [Design System Bridge](https://github.com/mmmtheory/Skillset/blob/8c10ffe5fcfbd926c69d5fa652da637dd037813f/skills/design-system-bridge/SKILL.md) | Convert flat theme files and verify nonempty output, aliases, and resolved token values. Complete resolver conversion yielded empty output in the trial. |
 | [Design Tokens Expert](https://github.com/ilikescience/design-tokens-skill/blob/787f9724ecc171715d132cdde2215a7ab88d8b0d/SKILL.md) | Resolve light and dark contexts with a pinned resolver. Prove alias preservation and override order before exporting platform values. |
 | [Design QA](https://github.com/mmmtheory/Skillset/blob/8c10ffe5fcfbd926c69d5fa652da637dd037813f/skills/design-qa/SKILL.md) | Compare an authoritative design and rendered states at named viewports. Validate the scanner input format before relying on its drift output. |
+| [Document Accessibility Wizard](https://github.com/Community-Access/accessibility-agents/blob/a538edc9edfb98cdd8bae96d6b79542874b478f7/skills/document-accessibility-wizard/SKILL.md) | Consolidate package findings and list skipped checks. Verify reading order and heading navigation in the intended reader or assistive technology before reporting an accessibility pass. |
 
 ## Visual communication
 
