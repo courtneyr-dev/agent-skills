@@ -7,7 +7,29 @@ Everything, grouped by install path. Back to the [README](../README.md), or use 
 
 [Design workflow](../skills/design-workflow/) routes design and critique to the project’s rules and checks review receipts for state coverage.
 
-[State inventory by Matthias Schmutz](https://github.com/mmmtheory/Skillset/tree/8c10ffe5fcfbd926c69d5fa652da637dd037813f/skills/state-inventory) derives states from actual operations and checks recovery copy. MIT.
+From the checkout you want to keep installed, preview the full Fleets collection with
+`./install.sh --dry-run -p fleets -a claude -a codex -a copilot`. If you want that collection,
+review the planned links and rerun with `--apply`. For Design Workflow alone, use your client’s
+skill installer or link the checkout’s `skills/design-workflow` directory under that client’s
+[personal skill root](PLATFORMS.md). Preserve any existing copy or link when deciding how to
+migrate. To undo a new link, verify it still points to the expected checkout and remove that link.
+
+*“Use Design Workflow to review this revision against the required states” → findings tied to
+captures and acceptance criteria, with the project owner named.*
+
+For a local receipt check, run these commands from the catalog root. The covered example exits 0.
+The incomplete example exits 1 and reports a shared producer and reviewer ID and a missing Retry
+capture.
+
+```bash
+python3 skills/design-workflow/scripts/check_review.py skills/design-workflow/fixtures/covered.json
+python3 skills/design-workflow/scripts/check_review.py skills/design-workflow/fixtures/incomplete.json
+```
+
+Verify the reviewer’s identity, the revision, and the rendered evidence through the project’s
+review process.
+
+[State inventory by Matthias Schmutz](https://github.com/mmmtheory/Skillset/tree/8c10ffe5fcfbd926c69d5fa652da637dd037813f/skills/state-inventory) derives states from actual operations and checks recovery copy. MIT. Install it separately through your skill manager using the linked commit, and retain the upstream license.
 
 ## WordPress sites — `-p wordpress`
 

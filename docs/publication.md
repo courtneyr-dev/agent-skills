@@ -72,9 +72,9 @@ is a deliberate policy edit, never a side effect of a missing source.
 | Mode | Count | Who owns the file | Generator behaviour |
 |---|---:|---|---|
 | `generated` | 67 | the private canonical skill | rewrites it; hand edits are drift |
-| `public-authored` | 8 | this repository | never written; each file declared and privacy-scanned |
+| `public-authored` | 10 | this repository | never written; each file declared and privacy-scanned |
 
-Public-authored: `wiki-cycle`, `weekly-site-health-audit`, `wiki-memory`,
+Public-authored: `design-workflow`, `editorial-quality`, `wiki-cycle`, `weekly-site-health-audit`, `wiki-memory`,
 `readwise-methods-review`, `job-search`, `company-fleets`, `factory-rig`, `factory-execute`. These
 are hand-written public editions with setup instructions and rationale a private copy has no reason
 to carry. `job-search` has no private counterpart at all. The last three are public editions of rig
