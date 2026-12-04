@@ -13,6 +13,8 @@ description: Route interface design, design critique, missing states, editorial 
 
 ## Review evidence
 
+For a raw JSON response, emit just the JSON value so a parser can read it directly.
+
 For a write whose outcome is unknown, keep status copy uncertain until the service confirms the result. Before an automatic or manual resend, verify that the previous attempt made no change or that the service guarantees safe replay for that exact operation.
 
 Given a directory of local artifacts, run `python3 scripts/check_review.py <receipt.json>` from this skill with Python 3.9 or newer. Use [the sample](fixtures/covered.json) for the receipt shape. The checker tests state coverage, capture path availability, and different producer and reviewer identifiers. Check the identities and artifact revision through the project owner. Inspect the captures and verify keyboard, screen reader, reflow, contrast, and reduced-motion results as applicable. Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for criterion references.
