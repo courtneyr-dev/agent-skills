@@ -1,7 +1,7 @@
 {
   "name": "agent-skills",
   "version": "1.1.1",
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "description": "Portable agent skills for any SKILL.md-compatible coding agent, plus a manifest of external skills installed from their own upstreams.",
   "skill_format": "https://code.claude.com/docs/en/skills",
   "skills": [
@@ -1236,6 +1236,37 @@
         "youtube-clipper"
       ],
       "description": "169 functional Agent Skills for interface design, media, motion, and documents. Install from the upstream skills directory."
+    },
+    {
+      "name": "ibelick UI Skills (suite)",
+      "kind": "external-suite",
+      "source": {
+        "repo": "ibelick/skills",
+        "path": "skills",
+        "ref": "main",
+        "pinned": "aa3806d9817883d1c9d7a0a31d14d22d2da06571"
+      },
+      "license": "MIT",
+      "redistributable": true,
+      "license_note": "Redistribution requires preserving the copyright notice and license text.",
+      "copyright": "Copyright (c) 2026 Julien Thibeaut",
+      "members": [
+        "baseline-ui",
+        "component-canvas",
+        "create-canvas",
+        "create-design-md",
+        "device-frames",
+        "extract-taste",
+        "filming-software",
+        "fixing-accessibility",
+        "fixing-metadata",
+        "fixing-motion-performance",
+        "improve-ui",
+        "photographing-software",
+        "session-reels",
+        "ui-skills-root"
+      ],
+      "description": "14 Agent Skills for UI cleanup, accessibility, metadata and motion fixes, design documentation, product photos and films, and session recaps."
     },
     {
       "name": "Meng To Skills (suite)",
