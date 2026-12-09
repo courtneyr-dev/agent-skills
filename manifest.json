@@ -1,7 +1,7 @@
 {
   "name": "agent-skills",
   "version": "1.1.1",
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "description": "Portable agent skills for any SKILL.md-compatible coding agent, plus a manifest of external skills installed from their own upstreams.",
   "skill_format": "https://code.claude.com/docs/en/skills",
   "skills": [
@@ -2119,6 +2119,21 @@
       "redistributable": true,
       "license_note": "Permissive. Redistribution permitted with copyright notice.",
       "description": "Deep security review of a diff or a specific file, grounded in 20 evidence-based pattern libraries extracted from 400+ real-world bugs in major open-source projects (Linux kernel, OpenSSL, Chromium, Firefox, curl, Go, Rust, Kubernetes, Next"
+    },
+    {
+      "name": "security-audit",
+      "kind": "external",
+      "source": {
+        "repo": "cloudflare/security-audit-skill",
+        "path": "skills/security-audit",
+        "ref": "main",
+        "pinned": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+      },
+      "license": "MIT",
+      "redistributable": true,
+      "license_note": "Redistribution requires preserving the copyright notice and license text.",
+      "copyright": "Copyright (c) 2025-2026 Cloudflare, Inc.",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts."
     },
     {
       "name": "setup-pstack",
@@ -7142,6 +7157,13 @@
       "note": "3 skills in this manifest link here, pinned at d70538707247. Linked, never copied; descriptions are trimmed from each skill's own frontmatter."
     },
     {
+      "work": "cloudflare/security-audit-skill",
+      "author": "Cloudflare, Inc.",
+      "license": "MIT",
+      "source": "https://github.com/cloudflare/security-audit-skill",
+      "note": "security-audit links to its upstream source at c1c8a8c14710."
+    },
+    {
       "work": "cloudflare/skills",
       "author": "Cloudflare",
       "license": "Apache-2.0",
@@ -7271,7 +7293,7 @@
   "source_policy": "Every entry points at the ORIGINAL source, never an intermediary. Where a skill reached this machine through a fork or a collection, the manifest names the upstream that actually published it and the fork is recorded separately. Two checks make that reliable: read the upstream's own credits before treating it as the origin, and never conclude 'no license' from the repo root alone — cursor/plugins has no root LICENSE but licenses each plugin directory, so the root check reports unlicensed for 44 skills that are in fact MIT.",
   "counts": {
     "vendored": 77,
-    "external": 343,
+    "external": 344,
     "external_unverified": 4,
     "_note": "Repository truth. Derived from manifest.skills and skills/ on disk; validated in CI."
   },

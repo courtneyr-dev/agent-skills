@@ -620,6 +620,7 @@ These belong to their authors and are never copied here. Each links to the **ori
 | [`agents-md-lint`](https://github.com/borkweb/skills/tree/main/skills/core/agents-md-lint) | [borkweb/skills](https://github.com/borkweb/skills) | MIT |
 | [`review-security`](https://github.com/borkweb/skills/tree/main/skills/core/review-security) | [borkweb/skills](https://github.com/borkweb/skills) | MIT |
 | [`writing-sql`](https://github.com/borkweb/skills/tree/main/skills/core/writing-sql) | [borkweb/skills](https://github.com/borkweb/skills) | MIT |
+| [`security-audit`](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT<br>Copyright (c) 2025-2026 Cloudflare, Inc. |
 | [`cloudflare-one`](https://github.com/cloudflare/skills/tree/main/skills/cloudflare-one) | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 |
 | [`gateway-workers`](https://github.com/cloudflare/skills/tree/main/skills/gateway-workers) | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 |
 | [`workers-best-practices`](https://github.com/cloudflare/skills/tree/main/skills/workers-best-practices) | [cloudflare/skills](https://github.com/cloudflare/skills) | Apache-2.0 |
