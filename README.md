@@ -6,7 +6,7 @@ agents is where they look for it, and how well that is actually proven. Claude C
 are runtime-proven here, as is GitHub Copilot CLI; Cursor, Gemini and OpenClaw are not. Run `./install.sh --grades`, or
 see [Platforms](docs/PLATFORMS.md).
 
-**77 skills here**, plus [343 individual skills and several suites from upstream repositories](docs/CATALOG.md).
+**77 skills here**, plus [344 individual skills and several suites from upstream repositories](docs/CATALOG.md).
 
 New to this? **[What is a skill?](docs/WHAT-IS-A-SKILL.md)**
 
