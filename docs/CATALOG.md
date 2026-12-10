@@ -909,6 +909,7 @@ Each link opens the published skill directory at the cataloged revision. The mem
 |---|---:|---|
 | [Meng To Skills](https://github.com/MengTo/skills/tree/5521c162a09dece59a6b4fa36fbadd31cd9e5f69/agent-skills) | 242 | MIT |
 | [OpenDesign functional skills](https://github.com/nexu-io/open-design/tree/829d4c6386089cbbbcf18b85220a1848f8409a3c/skills) | 169 | Apache-2.0 with per-skill terms |
+| [ibelick UI Skills](https://github.com/ibelick/skills/tree/aa3806d9817883d1c9d7a0a31d14d22d2da06571/skills) | 14 | MIT |
 
 ## Withheld — provenance unresolved (4)
 

@@ -4,6 +4,8 @@
 
 - Add `editorial-quality`: versioned editorial rules, local prose signals, descriptive profiles,
   and source and voice comparison for targeted revisions.
+- `editorial-quality`: report zero signals as "no registry signals", report only grades a named
+  rubric produced, and don't split sentences or fill rubric fields to reach a target score.
 
 ## 1.1.1 — 2026-11-29
 
