@@ -157,7 +157,10 @@ skills:
       deepread_check.py.bak-20260905-appendix: excluded
       deepread_check.py.bak-20260920-173520-prelinkcheck: excluded
       mirror_notes.py: public-authored
+      phase2_highlights.py: generated
       push_notes.py: generated
+      unmarked_copy.py: generated
+      verify_analysis.py: generated
       references/examples.md: public-authored
       references/master-db-discontinued.md: generated
       references/output-requirements.md: generated
@@ -173,6 +176,19 @@ skills:
       references/youtube-subtitle-fallback.md: generated
       template_library_reference.md: generated
       test_link_claims.py: public-authored
+    replace_text:
+      - file: verify_analysis.py
+        old: 'from deepread_check import missing_sections, structure_problems, tag_violations, link_claim_violations, pronoun_excess'
+        new: |
+          from deepread_check import missing_sections, tag_violations, link_claim_violations
+          structure_problems = missing_sections
+      - file: verify_analysis.py
+        old: |2
+              pe = pronoun_excess(t, tr)
+        new: ''
+      - file: verify_analysis.py
+        old: ' pronouns_excess={pe}'
+        new: ''
   readwise-synthesis-pass:
     mode: generated
     source: readwise-synthesis-pass

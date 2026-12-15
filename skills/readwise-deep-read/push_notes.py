@@ -163,6 +163,8 @@ def main():
     if not os.path.exists(args.path):
         sys.exit(f"ERROR: {args.path} not found")
     notes = open(args.path).read()
+    if re.search(r"^> \[!quote\].*\[cue:", notes, re.M):
+        sys.exit("Unresolved quote selectors: run verify_analysis.py --resolve-cues first")
     if len(notes.strip()) < 500:
         sys.exit(f"ERROR: {args.path} is only {len(notes)} chars — refusing to push a stub")
 

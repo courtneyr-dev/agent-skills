@@ -124,3 +124,20 @@ tag policy (`reader_tag_policy`): **topic tags only** — never dated, pipeline-
 (`youtube`, `video`, `article`, `podcast`, `transcript`) tags. Derive 3–6 topic tags from the
 analysis's YAML `tags:` (strip any format/pipeline ones). Apply with
 `reader_add_tags_to_document`. **Do NOT use a batch/pipeline tag** like `deepread-batch`.
+
+## Anchor video quotes and repair one section
+
+Use one selector line per video quote, such as `> [!quote] [cue:00:12:34 4-11]`. The
+timestamp identifies one transcript paragraph. The range selects its fourth
+through eleventh whitespace-delimited words. Leave the quote body empty and
+limit the range to 25 words.
+
+From the skill directory, run `python3 verify_analysis.py NOTE --transcript TRANSCRIPT --resolve-cues`.
+The script renders the exact quote and checks that it belongs to the cited cue.
+For a contained failure, run `python3 verify_analysis.py NOTE --section '## Exact heading'`.
+Give the repair writer the extracted section, the checker finding, and the
+relevant cues. Save the replacement in a separate file with the same heading.
+
+Apply the patch with `python3 verify_analysis.py NOTE --transcript TRANSCRIPT --replace-section '## Exact heading' REPLACEMENT`.
+The script updates only that section and its child headings, then reruns its
+checks on the full note, including the catalog edition's required headings.

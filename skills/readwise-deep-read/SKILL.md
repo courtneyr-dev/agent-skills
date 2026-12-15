@@ -22,6 +22,8 @@ the user pastes multiple URLs, says "process these URLs," "deep read these," "mo
 5. Phase 3 — confirmation + completion check + Obsidian sync
 6. Phase 4 — bulk mode (multi-doc inbox processing)
 
+For new YouTube notes, use cue selectors and the section-only repair commands in [Reader-native inline highlights](references/phase-2-inline-highlights.md). Resolve selectors and verify the note before saving.
+
 ## Reading map
 
 - When deciding whether or why to run this skill, or what it must not do, read references/purpose-and-triggers.md
